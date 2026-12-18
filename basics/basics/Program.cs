@@ -151,7 +151,7 @@ class Program
         x = x * x;
     }
 
-    // * Here the "param" is the key word, similar to args or ...params syntax in JS
+    // * Here the "param" is the key word, similar to args or ...args / arguments property in JS functions
     static int Sum(params int[] numbers)
     {
         return numbers.Sum();
